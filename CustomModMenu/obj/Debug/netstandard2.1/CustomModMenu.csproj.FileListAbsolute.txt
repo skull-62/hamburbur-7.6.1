@@ -1,0 +1,10 @@
+E:\GorillaTagModMenu\hamburbur-7.6.1\CustomModMenu\bin\Debug\netstandard2.1\CustomModMenu.deps.json
+E:\GorillaTagModMenu\hamburbur-7.6.1\CustomModMenu\bin\Debug\netstandard2.1\CustomModMenu.dll
+E:\GorillaTagModMenu\hamburbur-7.6.1\CustomModMenu\bin\Debug\netstandard2.1\CustomModMenu.pdb
+E:\GorillaTagModMenu\hamburbur-7.6.1\CustomModMenu\obj\Debug\netstandard2.1\CustomModMenu.csproj.AssemblyReference.cache
+E:\GorillaTagModMenu\hamburbur-7.6.1\CustomModMenu\obj\Debug\netstandard2.1\CustomModMenu.GeneratedMSBuildEditorConfig.editorconfig
+E:\GorillaTagModMenu\hamburbur-7.6.1\CustomModMenu\obj\Debug\netstandard2.1\CustomModMenu.AssemblyInfoInputs.cache
+E:\GorillaTagModMenu\hamburbur-7.6.1\CustomModMenu\obj\Debug\netstandard2.1\CustomModMenu.AssemblyInfo.cs
+E:\GorillaTagModMenu\hamburbur-7.6.1\CustomModMenu\obj\Debug\netstandard2.1\CustomModMenu.csproj.CoreCompileInputs.cache
+E:\GorillaTagModMenu\hamburbur-7.6.1\CustomModMenu\obj\Debug\netstandard2.1\CustomModMenu.dll
+E:\GorillaTagModMenu\hamburbur-7.6.1\CustomModMenu\obj\Debug\netstandard2.1\CustomModMenu.pdb
